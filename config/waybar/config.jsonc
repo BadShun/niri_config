@@ -15,7 +15,12 @@
 
     "group/power": {
         "orientation": "horizontal",
-        "modules": ["custom/logout", "custom/reboot", "custom/shutdown"]
+        "modules": ["custom/suspend", "custom/logout", "custom/reboot", "custom/shutdown"]
+    },
+    "custom/suspend": {
+        "format": "\uf186",
+        "tooltip-format": "休眠（挂起）",
+        "on-click": "systemctl suspend"
     },
     "custom/logout": {
         "format": "\uf2f5",

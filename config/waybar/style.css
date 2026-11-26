@@ -120,6 +120,7 @@ window#waybar.empty #window {
     padding: 3px;
 }
 
+#custom-suspend,
 #custom-logout,
 #custom-reboot,
 #custom-shutdown {
@@ -130,6 +131,7 @@ window#waybar.empty #window {
     font-weight: 900;
 }
 
+#custom-suspend:hover,
 #custom-logout:hover,
 #custom-reboot:hover,
 #custom-shutdown:hover {
