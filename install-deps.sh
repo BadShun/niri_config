@@ -17,7 +17,7 @@ if [[ ${ID:-} != fedora ]] || ! command -v dnf >/dev/null; then
 fi
 
 packages=(
-    niri waybar rofi alacritty swaybg swaylock
+    niri waybar rofi alacritty swaybg swaylock cliphist wl-clipboard ImageMagick wtype
     xwayland-satellite xorg-x11-server-Xwayland xdg-desktop-portal-gtk
     fcitx5 fcitx5-rime brise fcitx5-gtk3 fcitx5-gtk4 fcitx5-qt5 fcitx5-qt6
     python3-gobject gtk-layer-shell util-linux

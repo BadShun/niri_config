@@ -31,6 +31,7 @@ cd niri_config
 
 - Niri 窗口四角圆角、Chrome 半宽打开、终端毛玻璃，以及窗口模式与独立会话使用不同修饰键的快捷键面板。VMware 客户机额外应用软件光标设置。
 - Waybar 显示工作区、窗口标题、时钟、托盘、网络和音量。Rofi 初次打开只有一行带 `>` 的输入框，输入后显示匹配项。
+- Cliphist 记录文字和图片。按 `Super+V` 打开与启动器同款毛玻璃主题的历史菜单，图片条目带缩略图预览（由 ImageMagick 生成并缓存）。选中一项按回车会复制并自动粘贴到当前输入框（wtype 模拟按键，终端自动改用 Ctrl+Shift+V）。
 - Alacritty 使用 JetBrains Mono、半透明背景和内边距。仓库内含普通及斜体可变字体，安装到当前用户的字体目录。
 - Fcitx5 在 Niri 中自动启动或连接现有实例，预置 Rime，使用 `Ctrl+Space` 切换中文输入。XWayland Video Bridge 的用户自启动项已禁用。
 

@@ -274,6 +274,7 @@ layout {
 spawn-sh-at-startup r#"exec waybar -c "${XDG_CONFIG_HOME:-$HOME/.config}/waybar/config.jsonc" -s "${XDG_CONFIG_HOME:-$HOME/.config}/waybar/style.css""#
 spawn-sh-at-startup r#"exec swaybg -i "${XDG_CONFIG_HOME:-$HOME/.config}/niri/wallpapers/dusk-mountains.png" -m fill"#
 spawn-sh-at-startup r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/fcitx5-start.sh""#
+spawn-sh-at-startup r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/clipboard.sh" watch"#
 
 environment {
     XMODIFIERS "@im=fcitx"
@@ -398,6 +399,7 @@ binds {
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
     Mod+D hotkey-overlay-title="搜索应用" repeat=false { spawn-sh r#"exec rofi -no-config -theme "${XDG_CONFIG_HOME:-$HOME/.config}/rofi/niri-glass.rasi" -show drun"#; }
+    Super+V hotkey-overlay-title="剪贴板历史" repeat=false { spawn-sh r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/clipboard.sh" menu"#; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
@@ -627,8 +629,8 @@ binds {
     Mod+Shift+Equal { set-window-height "+10%"; }
 
     // Move the focused window between the floating and the tiling layout.
-    Mod+V       { toggle-window-floating; }
-    Mod+Shift+V { switch-focus-between-floating-and-tiling; }
+    Super+Shift+V { toggle-window-floating; }
+    Mod+Ctrl+V    { switch-focus-between-floating-and-tiling; }
 
     // Toggle tabbed column display mode.
     // Windows in this column will appear as vertical tabs,
