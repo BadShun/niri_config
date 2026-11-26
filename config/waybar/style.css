@@ -19,6 +19,7 @@ window#waybar {
 #workspaces,
 #window,
 #clock,
+#power,
 #status {
     background-color: @surface;
     border: 1px solid @outline;
@@ -112,6 +113,27 @@ window#waybar.empty #window {
 }
 
 #pulseaudio:hover {
+    color: @text;
+}
+
+#power {
+    padding: 3px;
+}
+
+#custom-logout,
+#custom-reboot,
+#custom-shutdown {
+    padding: 0 8px;
+    border-radius: 8px;
+    color: @accent;
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+#custom-logout:hover,
+#custom-reboot:hover,
+#custom-shutdown:hover {
+    background-color: #34364e;
     color: @text;
 }
 

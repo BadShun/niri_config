@@ -11,7 +11,27 @@
 
     "modules-left": ["niri/workspaces", "niri/window"],
     "modules-center": ["clock"],
-    "modules-right": ["group/status"],
+    "modules-right": ["group/status", "group/power"],
+
+    "group/power": {
+        "orientation": "horizontal",
+        "modules": ["custom/logout", "custom/reboot", "custom/shutdown"]
+    },
+    "custom/logout": {
+        "format": "\uf2f5",
+        "tooltip-format": "注销",
+        "on-click": "niri msg action quit"
+    },
+    "custom/reboot": {
+        "format": "\uf2f9",
+        "tooltip-format": "重启",
+        "on-click": "systemctl reboot"
+    },
+    "custom/shutdown": {
+        "format": "\uf011",
+        "tooltip-format": "关机",
+        "on-click": "systemctl poweroff"
+    },
 
     "niri/workspaces": {
         "format": "{value}",
