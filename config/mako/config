@@ -1,0 +1,19 @@
+font=Noto Sans, Noto Sans CJK SC 11
+background-color=#161a29f0
+text-color=#e7ebf7
+border-color=#b9c6ec55
+border-size=1
+border-radius=15
+width=344
+height=140
+padding=12,16
+outer-margin=12
+margin=0,0,8,0
+anchor=top-right
+layer=overlay
+max-icon-size=32
+icon-border-radius=7
+format=<b>%s</b>\n<span foreground="#aab3cc">%b</span>
+
+[urgency=critical]
+border-color=#f2a6aa

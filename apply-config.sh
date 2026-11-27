@@ -11,14 +11,14 @@ while (( $# > 0 )); do
 安装当前用户的配置、壁纸和字体，并备份即将被替换的文件。
 
 --skip-config 软件    保留该软件的配置。可重复指定。
-可选软件：alacritty、fcitx5、rofi、waybar、xwaylandvideobridge
+可选软件：alacritty、fcitx5、mako、rofi、waybar、xwaylandvideobridge
 示例：./apply-config.sh --skip-config fcitx5 --skip-config alacritty
 EOF
             exit 0
             ;;
         --skip-config)
             case ${2-} in
-                alacritty|fcitx5|rofi|waybar|xwaylandvideobridge) skipped[$2]=1 ;;
+                alacritty|fcitx5|mako|rofi|waybar|xwaylandvideobridge) skipped[$2]=1 ;;
                 '') printf '%s\n' '--skip-config 需要一个软件名称。' >&2; exit 2 ;;
                 *) printf '无法跳过此配置：%s\n' "$2" >&2; exit 2 ;;
             esac
@@ -117,6 +117,9 @@ else
 fi
 if [[ -z ${skipped[alacritty]-} ]]; then
     files+=(config/alacritty/alacritty.toml)
+fi
+if [[ -z ${skipped[mako]-} ]]; then
+    files+=(config/mako/config)
 fi
 if [[ -z ${skipped[fcitx5]-} ]]; then
     files+=(config/fcitx5/config config/fcitx5/profile
