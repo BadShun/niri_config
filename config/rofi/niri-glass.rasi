@@ -56,7 +56,8 @@ entry {
 
 listview {
     lines: 6;
-    require-input: true;
+    require-input: false;
+    cycle: false;
     fixed-height: false;
     dynamic: true;
     scrollbar: false;
