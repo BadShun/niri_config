@@ -31,7 +31,6 @@ window#waybar {
 }
 
 #workspaces button {
-    min-width: 20px;
     margin: 0 1px;
     padding: 0 6px;
     background: transparent;
@@ -43,6 +42,8 @@ window#waybar {
 }
 
 #workspaces button label {
+    /* Give the label the full content width so GTK centers the workspace number. */
+    min-width: 20px;
     font-family: "JetBrains Mono", "Noto Sans CJK SC", monospace;
     font-weight: 600;
 }
