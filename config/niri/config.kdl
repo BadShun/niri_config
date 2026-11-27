@@ -398,7 +398,7 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
-    Mod+D hotkey-overlay-title="搜索应用" repeat=false { spawn-sh r#"exec rofi -no-config -theme "${XDG_CONFIG_HOME:-$HOME/.config}/rofi/niri-glass.rasi" -show drun"#; }
+    Mod+D hotkey-overlay-title="搜索应用" repeat=false { spawn-sh r#"exec rofi -no-config -no-click-to-exit -theme "${XDG_CONFIG_HOME:-$HOME/.config}/rofi/niri-glass.rasi" -show drun"#; }
     Super+V hotkey-overlay-title="剪贴板历史" repeat=false { spawn-sh r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/clipboard.sh" menu"#; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
 
