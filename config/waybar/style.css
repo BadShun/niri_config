@@ -115,12 +115,53 @@ window#waybar.empty #window {
     font-weight: 600;
 }
 
+/* Fixed slots keep the popup centered as the percentage changes. */
+#backlight.available,
+#pulseaudio {
+    min-width: 56px;
+}
+
 #backlight:hover,
 #pulseaudio:hover {
     color: @text;
 }
 
+window#waybar-slider-popup {
+    background: transparent;
+}
+
+window#waybar-slider-popup scale {
+    padding: 10px 14px;
+    background-color: @surface;
+    border: 1px solid @outline;
+    border-radius: 12px;
+}
+
+window#waybar-slider-popup trough {
+    min-height: 6px;
+    border-radius: 4px;
+    background-image: none;
+    background-color: #34364e;
+}
+
+window#waybar-slider-popup highlight {
+    border-radius: 4px;
+    background-image: none;
+    background-color: @accent;
+}
+
+window#waybar-slider-popup slider {
+    min-width: 12px;
+    min-height: 12px;
+    margin: -2px;
+    border-radius: 50%;
+    background-image: none;
+    background-color: @text;
+    box-shadow: none;
+}
+
 #custom-settings {
+    min-width: 16px;
     margin-left: 8px;
     color: @accent;
     font-family: "Font Awesome 6 Free";
@@ -139,6 +180,7 @@ window#waybar.empty #window {
 #custom-logout,
 #custom-reboot,
 #custom-shutdown {
+    min-width: 14px;
     padding: 0 8px;
     border-radius: 8px;
     color: @accent;
