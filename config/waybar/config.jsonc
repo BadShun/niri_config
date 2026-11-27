@@ -63,7 +63,12 @@
     },
     "group/status": {
         "orientation": "horizontal",
-        "modules": ["tray", "network", "pulseaudio"]
+        "modules": ["tray", "network", "pulseaudio", "custom/settings"]
+    },
+    "custom/settings": {
+        "format": "\uf013",
+        "tooltip-format": "KDE 系统设置",
+        "on-click": "systemsettings"
     },
     "network": {
         "format-wifi": "\uf1eb",
@@ -75,7 +80,8 @@
         "tooltip-format-ethernet": "{ifname}\n{ipaddr}",
         "tooltip-format-linked": "{ifname} · 未获取 IP 地址",
         "tooltip-format-disconnected": "网络未连接",
-        "tooltip-format-disabled": "无线网络已关闭"
+        "tooltip-format-disabled": "无线网络已关闭",
+        "on-click": "kcmshell6 kcm_mobile_wifi"
     },
     "pulseaudio": {
         "format": "<span font_family='Font Awesome 6 Free' weight='900'>{icon}</span>  {volume}%",
