@@ -85,9 +85,12 @@
     },
     "backlight": {
         "format": "<span font_family='Font Awesome 6 Free' weight='900'>\uf185</span>  {percent}%",
-        "tooltip-format": "屏幕亮度：{percent}%\n滚轮调节亮度",
+        "tooltip-format": "屏幕亮度：{percent}%\n左键展开滑块 · 滚轮调节亮度",
+        "cursor": true,
+        "states": {"available": 0},
         "scroll-step": 5,
-        "min-brightness": 5
+        "min-brightness": 5,
+        "on-click": "exec python3 \"${XDG_CONFIG_HOME:-$HOME/.config}/waybar/slider-popup.py\" brightness"
     },
     "pulseaudio": {
         "format": "<span font_family='Font Awesome 6 Free' weight='900'>{icon}</span>  {volume}%",
@@ -97,9 +100,11 @@
             "headset": "\uf025",
             "default": ["\uf026", "\uf027", "\uf028"]
         },
-        "tooltip-format": "{desc}\n滚轮调节音量 · 点击切换静音",
+        "tooltip-format": "{desc}\n左键展开滑块 · 滚轮调节音量 · 右键切换静音",
+        "cursor": true,
         "scroll-step": 5,
         "max-volume": 100,
-        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+        "on-click": "exec python3 \"${XDG_CONFIG_HOME:-$HOME/.config}/waybar/slider-popup.py\" volume",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
     }
 }
