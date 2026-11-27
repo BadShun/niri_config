@@ -19,7 +19,7 @@ fi
 packages=(
     niri waybar rofi alacritty swaybg swaylock cliphist wl-clipboard ImageMagick wtype
     xwayland-satellite xorg-x11-server-Xwayland xdg-desktop-portal-gtk
-    fcitx5 fcitx5-rime brise fcitx5-gtk3 fcitx5-gtk4 fcitx5-qt5 fcitx5-qt6
+    fcitx5 fcitx5-rime brise librime-lua fcitx5-gtk3 fcitx5-gtk4 fcitx5-qt5 fcitx5-qt6
     python3-gobject gtk-layer-shell util-linux
     fontconfig breeze-icon-theme google-noto-sans-fonts google-noto-sans-cjk-vf-fonts
     fontawesome-6-free-fonts

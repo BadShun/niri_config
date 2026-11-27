@@ -119,7 +119,13 @@ if [[ -z ${skipped[alacritty]-} ]]; then
     files+=(config/alacritty/alacritty.toml)
 fi
 if [[ -z ${skipped[fcitx5]-} ]]; then
-    files+=(config/fcitx5/config config/fcitx5/profile)
+    files+=(config/fcitx5/config config/fcitx5/profile
+        config/fcitx5/conf/classicui.conf config/fcitx5/conf/rime.conf)
+    mkdir -p -- "$staging/data"
+    cp -R -- "$repo/assets/fcitx5" "$staging/data/fcitx5"
+    while IFS= read -r -d '' path; do
+        files+=("${path#"$staging"/}")
+    done < <(find "$staging/data/fcitx5" -type f -print0)
 fi
 if [[ -z ${skipped[xwaylandvideobridge]-} ]]; then
     files+=(config/autostart/org.kde.xwaylandvideobridge.desktop)

@@ -33,7 +33,8 @@ cd niri_config
 - Waybar 显示工作区、窗口标题、时钟、托盘、网络和音量。Rofi 初次打开只有一行带 `>` 的输入框，输入后显示匹配项。
 - Cliphist 记录文字和图片。按 `Super+V` 打开与启动器同款毛玻璃主题的历史菜单，图片条目带缩略图预览（由 ImageMagick 生成并缓存）。选中一项按回车会复制并自动粘贴到当前输入框（wtype 模拟按键，终端自动改用 Ctrl+Shift+V）。
 - Alacritty 使用 JetBrains Mono、半透明背景和内边距。仓库内含普通及斜体可变字体，安装到当前用户的字体目录。
-- Fcitx5 在 Niri 中自动启动或连接现有实例，预置 Rime，使用 `Ctrl+Space` 切换中文输入。XWayland Video Bridge 的用户自启动项已禁用。
+- Fcitx5 在 Niri 中自动启动或连接现有实例，使用 `Ctrl+Space` 切换中文输入。仓库附带 [OriDark 候选框主题](https://github.com/Reverier-Xu/Ori-fcitx5)和[雾凇拼音](https://github.com/iDvel/rime-ice)，完整方案需要 librime 的 Lua 插件。已有 Rime 配置的机器应用后，可从托盘菜单执行「重新部署」，再在 Rime 激活时按 `F4` 选择「雾凇拼音」。
+- XWayland Video Bridge 的用户自启动项已禁用。
 
 | 操作 | KDE 窗口模式 | 独立 Niri 会话 |
 | --- | --- | --- |
