@@ -92,7 +92,8 @@ window#waybar.empty #window {
 }
 
 #tray image,
-#network {
+#network,
+#backlight {
     margin-right: 8px;
 }
 
@@ -108,11 +109,13 @@ window#waybar.empty #window {
     color: @secondary;
 }
 
+#backlight,
 #pulseaudio {
     color: @accent;
     font-weight: 600;
 }
 
+#backlight:hover,
 #pulseaudio:hover {
     color: @text;
 }
