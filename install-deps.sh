@@ -24,6 +24,7 @@ packages=(
     fontconfig breeze-icon-theme google-noto-sans-fonts google-noto-sans-cjk-vf-fonts
     fontawesome-6-free-fonts
     pipewire-pulseaudio wireplumber playerctl brightnessctl
+    plasma-nm kf6-kcmutils plasma-systemsettings
 )
 
 if (( EUID == 0 )); then
