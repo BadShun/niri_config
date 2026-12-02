@@ -31,7 +31,7 @@ cd niri_config
 
 - Niri 窗口四角圆角、Chrome 半宽打开、终端毛玻璃，以及窗口模式与独立会话使用不同修饰键的快捷键面板。VMware 客户机额外应用软件光标设置。
 - Waybar 显示工作区、窗口标题、时钟、托盘、网络和音量。Rofi 打开时按名称显示应用，输入即可筛选，浏览到列表首尾时会停住。
-- Mako 在屏幕右上角显示深色圆角通知，紧急通知使用淡粉色边框。如果 Mako 已在运行，可执行 `makoctl reload` 立即加载样式。
+- 屏幕右上角完整显示最多三条通知，更多通知以错开的卡片边缘叠在第三条后面。鼠标移到堆叠卡片时展开全部通知，移出通知区域后收起。Mako 处理通知动作、超时和历史，紧急通知使用淡粉色边框。
 - Cliphist 记录文字和图片。按 `Super+V` 打开与启动器同款毛玻璃主题的历史菜单，图片条目带缩略图预览（由 ImageMagick 生成并缓存）。选中一项按回车会复制并自动粘贴到当前输入框（wtype 模拟按键，终端自动改用 Ctrl+Shift+V）。
 - Alacritty 使用 JetBrains Mono、半透明背景和内边距。仓库内含普通及斜体可变字体，安装到当前用户的字体目录。
 - Fcitx5 在 Niri 中自动启动或连接现有实例，使用 `Ctrl+Space` 切换中文输入。仓库附带 [OriDark 候选框主题](https://github.com/Reverier-Xu/Ori-fcitx5)和[雾凇拼音](https://github.com/iDvel/rime-ice)，完整方案需要 librime 的 Lua 插件。已有 Rime 配置的机器应用后，可从托盘菜单执行「重新部署」，再在 Rime 激活时按 `F4` 选择「雾凇拼音」。
