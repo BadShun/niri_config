@@ -118,8 +118,10 @@ fi
 if [[ -z ${skipped[alacritty]-} ]]; then
     files+=(config/alacritty/alacritty.toml)
 fi
-if [[ -z ${skipped[mako]-} ]]; then
-    files+=(config/mako/config)
+if [[ -n ${skipped[mako]-} ]]; then
+    sed -i '/^spawn-sh-at-startup.*\/mako\/stack\.py/d' "$niri_config"
+else
+    files+=(config/mako/config config/mako/stack.py config/mako/stack.css)
 fi
 if [[ -z ${skipped[fcitx5]-} ]]; then
     files+=(config/fcitx5/config config/fcitx5/profile

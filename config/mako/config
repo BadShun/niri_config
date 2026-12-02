@@ -11,9 +11,13 @@ outer-margin=12
 margin=0,0,8,0
 anchor=top-right
 layer=overlay
+max-visible=3
 max-icon-size=32
 icon-border-radius=7
 format=<b>%s</b>\n<span foreground="#aab3cc">%b</span>
 
 [urgency=critical]
 border-color=#f2a6aa
+
+[mode=stacked-popups]
+invisible=1

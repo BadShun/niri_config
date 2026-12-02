@@ -1,0 +1,49 @@
+#notification-stack {
+    background: transparent;
+    color: #e7ebf7;
+    font-family: "Noto Sans", "Noto Sans CJK SC", sans-serif;
+    font-size: 11pt;
+}
+
+#notification-stack .card {
+    background-color: rgba(22, 26, 41, 0.97);
+    border: 1px solid #454d68;
+    border-radius: 15px;
+    padding: 12px 16px;
+}
+
+#notification-stack .critical {
+    border-color: #f2a6aa;
+}
+
+#notification-stack .summary {
+    font-weight: bold;
+}
+
+#notification-stack .body {
+    color: #aab3cc;
+}
+
+#notification-stack button {
+    min-height: 0;
+    min-width: 0;
+    padding: 3px 7px;
+    border: 0;
+    border-radius: 6px;
+    background: none;
+    color: #c4b5fd;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+#notification-stack button:hover {
+    background-color: #34364e;
+    color: #e7ebf7;
+}
+
+#notification-stack .stack-edge {
+    border-radius: 0 0 9px 9px;
+    border: 1px solid #454d68;
+    border-top: 0;
+    background-color: #242a40;
+}

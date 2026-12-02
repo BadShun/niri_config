@@ -272,6 +272,7 @@ layout {
 
 // This line starts waybar, a commonly used bar for Wayland compositors.
 spawn-sh-at-startup r#"exec waybar -c "${XDG_CONFIG_HOME:-$HOME/.config}/waybar/config.jsonc" -s "${XDG_CONFIG_HOME:-$HOME/.config}/waybar/style.css""#
+spawn-sh-at-startup r#"exec env GDK_BACKEND=wayland python3 "${XDG_CONFIG_HOME:-$HOME/.config}/mako/stack.py""#
 spawn-sh-at-startup r#"exec swaybg -i "${XDG_CONFIG_HOME:-$HOME/.config}/niri/wallpapers/dusk-mountains.png" -m fill"#
 spawn-sh-at-startup r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/fcitx5-start.sh""#
 spawn-sh-at-startup r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/clipboard.sh" watch"#
