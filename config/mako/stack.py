@@ -20,6 +20,7 @@ MAKO_PATH = "/fr/emersion/Mako"
 MAKO_INTERFACE = "fr.emersion.Mako"
 STACK_MODE = "stacked-popups"
 VISIBLE_LIMIT = 3
+STACK_WIDTH = 344
 STACK_TRANSITION_MS = 200
 
 
@@ -73,6 +74,14 @@ def notification_label(text, style_class, max_lines):
     return label
 
 
+class NotificationCards(Gtk.Box):
+    def do_get_preferred_height(self):
+        # GtkScrolledWindow queries the child's height without supplying a width.
+        # Measure wrapped labels at the popup width.
+        minimum_width, _ = self.get_preferred_width()
+        return self.get_preferred_height_for_width(max(STACK_WIDTH, minimum_width))
+
+
 class NotificationStack:
     def __init__(self, app):
         self.notifications = []
@@ -82,7 +91,7 @@ class NotificationStack:
         self.window.set_name("notification-stack")
         self.window.set_decorated(False)
         self.window.set_resizable(False)
-        self.window.set_default_size(344, -1)
+        self.window.set_default_size(STACK_WIDTH, -1)
         self.window.set_visual(self.window.get_screen().get_rgba_visual())
         GtkLayerShell.init_for_window(self.window)
         GtkLayerShell.set_namespace(self.window, "niri-notification-stack")
@@ -93,8 +102,8 @@ class NotificationStack:
             GtkLayerShell.set_anchor(self.window, edge, True)
             GtkLayerShell.set_margin(self.window, edge, 12)
 
-        cards = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
-        cards.set_size_request(344, -1)
+        cards = NotificationCards(orientation=Gtk.Orientation.VERTICAL, spacing=8)
+        cards.set_size_request(STACK_WIDTH, -1)
         self.leading = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
         cards.pack_start(self.leading, False, False, 0)
 
