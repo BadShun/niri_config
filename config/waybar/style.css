@@ -91,7 +91,28 @@ window#waybar.empty #window {
     padding: 3px 10px;
 }
 
-#tray image,
+#tray {
+    margin-right: 0.25em;
+}
+
+#tray > * {
+    border-radius: 0.55em;
+    transition: background-color 120ms ease-out;
+}
+
+#tray > *:hover {
+    background-color: alpha(@accent, 0.26);
+}
+
+#tray image {
+    margin: 0 0.45em;
+    transition: -gtk-icon-transform 120ms ease-out;
+}
+
+#tray > *:hover image {
+    -gtk-icon-transform: scale(1.35);
+}
+
 #network,
 #backlight {
     margin-right: 8px;
