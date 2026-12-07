@@ -10,7 +10,7 @@
     "reload_style_on_change": true,
 
     "modules-left": ["niri/workspaces", "niri/window"],
-    "modules-center": ["clock"],
+    "modules-center": ["group/datetime"],
     "modules-right": ["group/status", "group/power"],
 
     "group/power": {
@@ -49,14 +49,21 @@
         "max-length": 26,
         "separate-outputs": true
     },
-    "clock": {
-        "format": "{0:%H:%M}  <span foreground='#AAB3CC' weight='normal'>{0:%m/%d}</span>",
-        "tooltip-format": "<tt>{calendar}</tt>",
-        "calendar": {
-            "format": {
-                "today": "<span color='#C4B5FD'><b>{}</b></span>"
-            }
-        }
+    "group/datetime": {
+        "orientation": "horizontal",
+        "modules": ["clock#time", "clock#date"]
+    },
+    "clock#time": {
+        "format": "{0:%H:%M}  ",
+        "tooltip": false,
+        "cursor": true,
+        "on-click": "exec python3 \"${XDG_CONFIG_HOME:-$HOME/.config}/waybar/clock-popup.py\" time"
+    },
+    "clock#date": {
+        "format": "<span foreground='#AAB3CC' weight='normal'>{0:%m/%d}</span>",
+        "tooltip": false,
+        "cursor": true,
+        "on-click": "exec python3 \"${XDG_CONFIG_HOME:-$HOME/.config}/waybar/clock-popup.py\" date"
     },
     "tray": {
         "icon-size": 15

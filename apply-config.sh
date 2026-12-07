@@ -108,7 +108,8 @@ files=(
 if [[ -n ${skipped[waybar]-} ]]; then
     sed -i '/^spawn-sh-at-startup r#"exec waybar -c /c\spawn-at-startup "waybar"' "$niri_config"
 else
-    files+=(config/waybar/config.jsonc config/waybar/style.css config/waybar/slider-popup.py)
+    files+=(config/waybar/config.jsonc config/waybar/style.css
+        config/waybar/slider-popup.py config/waybar/clock-popup.py)
 fi
 if [[ -n ${skipped[rofi]-} ]]; then
     sed -i -E 's/(\{ )spawn-sh r#"exec rofi -no-config -theme .* -show drun"#(; \})$/\1spawn "rofi" "-show" "drun"\2/' "$niri_config"

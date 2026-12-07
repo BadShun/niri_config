@@ -18,7 +18,7 @@ window#waybar {
 
 #workspaces,
 #window,
-#clock,
+#datetime,
 #power,
 #status {
     background-color: @surface;
@@ -80,11 +80,102 @@ window#waybar.empty #window {
     background: transparent;
 }
 
-#clock {
-    padding: 0 14px;
+#datetime #clock {
     color: @text;
     font-family: "JetBrains Mono", monospace;
     font-weight: 700;
+}
+
+#datetime #clock.time {
+    padding-left: 14px;
+}
+
+#datetime #clock.date {
+    padding-right: 14px;
+}
+
+window#waybar-clock-popup,
+window#waybar-clock-dismiss {
+    background: transparent;
+}
+
+window#waybar-clock-popup {
+    color: @text;
+}
+
+#waybar-clock-popup .panel {
+    padding: 16px;
+    background-color: @surface;
+    border: 1px solid @outline;
+    border-radius: 12px;
+}
+
+#waybar-clock-popup .time {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+#waybar-clock-popup .date {
+    color: @secondary;
+}
+
+#waybar-clock-popup .calendar-card {
+    border: 1px solid @outline;
+    border-radius: 8px;
+    background-color: #1c2031;
+}
+
+#waybar-clock-popup .calendar-header {
+    margin: 5px 5px 0;
+    padding: 3px;
+    border-radius: 7px;
+    background-color: #252a3d;
+    color: @accent;
+    font-weight: 600;
+}
+
+#waybar-clock-popup calendar {
+    padding: 5px;
+    border-radius: 8px;
+    background-color: transparent;
+    /* GTK 3 places day numbers at the top of their cells. Draw the text
+       at the vertical padding offset to center it within each cell. */
+    color: transparent;
+    text-shadow: 0 5px @text;
+}
+
+#waybar-clock-popup calendar.highlight {
+    color: @accent;
+    text-shadow: none;
+}
+
+#waybar-clock-popup calendar:indeterminate {
+    text-shadow: 0 5px #8590ad;
+}
+
+#waybar-clock-popup calendar:selected {
+    text-shadow: 0 5px #201735;
+    background-color: @accent;
+}
+
+#waybar-clock-popup button {
+    padding: 5px 10px;
+    border-radius: 7px;
+    background: #34364e;
+    box-shadow: none;
+    color: @text;
+}
+
+#waybar-clock-popup button:hover {
+    background-color: #494c69;
+}
+
+#waybar-clock-popup .calendar-header button {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0;
+    color: @accent;
 }
 
 #status {
