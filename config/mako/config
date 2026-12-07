@@ -12,6 +12,8 @@ margin=0,0,8,0
 anchor=top-right
 layer=overlay
 max-visible=3
+default-timeout=5000
+ignore-timeout=1
 max-icon-size=32
 icon-border-radius=7
 format=<b>%s</b>\n<span foreground="#aab3cc">%b</span>
