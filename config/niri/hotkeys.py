@@ -18,6 +18,7 @@ GROUPS = (
         ("打开终端", "Mod + T"),
         ("搜索应用", "Mod + D"),
         ("剪贴板历史", "Super + V"),
+        ("切换壁纸", "Super + Shift + W"),
         ("关闭当前窗口", "Mod + Q"),
         ("区域截图", "Super + Shift + S"),
         ("退出 Niri", "Mod + Shift + E"),

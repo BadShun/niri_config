@@ -273,7 +273,7 @@ layout {
 // This line starts waybar, a commonly used bar for Wayland compositors.
 spawn-sh-at-startup r#"exec waybar -c "${XDG_CONFIG_HOME:-$HOME/.config}/waybar/config.jsonc" -s "${XDG_CONFIG_HOME:-$HOME/.config}/waybar/style.css""#
 spawn-sh-at-startup r#"exec env GDK_BACKEND=wayland python3 "${XDG_CONFIG_HOME:-$HOME/.config}/mako/stack.py""#
-spawn-sh-at-startup r#"exec swaybg -i "${XDG_CONFIG_HOME:-$HOME/.config}/niri/wallpapers/dusk-mountains.png" -m fill"#
+spawn-sh-at-startup r#"exec /usr/bin/python3 "${XDG_CONFIG_HOME:-$HOME/.config}/niri/wallpaper.py" start"#
 spawn-sh-at-startup r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/fcitx5-start.sh""#
 spawn-sh-at-startup r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/clipboard.sh" watch"#
 
@@ -408,6 +408,7 @@ binds {
         "#
     }
     Super+V hotkey-overlay-title="剪贴板历史" repeat=false { spawn-sh r#"exec /bin/sh "${XDG_CONFIG_HOME:-$HOME/.config}/niri/clipboard.sh" menu"#; }
+    Super+Shift+W hotkey-overlay-title="切换壁纸" repeat=false { spawn-sh r#"exec /usr/bin/python3 "${XDG_CONFIG_HOME:-$HOME/.config}/niri/wallpaper.py" menu"#; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: hyprlock" { spawn "hyprlock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.

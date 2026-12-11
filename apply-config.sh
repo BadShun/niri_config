@@ -99,7 +99,8 @@ if command -v systemd-detect-virt >/dev/null && [[ $(systemd-detect-virt --vm ||
 fi
 
 files=(
-    config/niri/fcitx5-start.sh config/niri/clipboard.sh config/niri/hotkeys.py config/niri/hotkeys.css
+    config/niri/fcitx5-start.sh config/niri/clipboard.sh config/niri/wallpaper.py
+    config/niri/hotkeys.py config/niri/hotkeys.css
     config/niri/wallpapers/dusk-mountains.png
     "data/$font_dir/JetBrainsMono[wght].ttf" "data/$font_dir/JetBrainsMono_Italic[wght].ttf"
     "data/$font_dir/OFL.txt"

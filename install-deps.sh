@@ -34,4 +34,4 @@ fi
 
 "${dnf_cmd[@]}" install -y "${packages[@]}"
 "${dnf_cmd[@]}" copr enable -y sdegler/hyprland
-"${dnf_cmd[@]}" install -y hyprlock
+"${dnf_cmd[@]}" install -y hyprlock mpvpaper
