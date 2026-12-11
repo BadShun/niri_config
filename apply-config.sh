@@ -121,7 +121,7 @@ if [[ -z ${skipped[alacritty]-} ]]; then
     files+=(config/alacritty/alacritty.toml)
 fi
 if [[ -z ${skipped[hyprlock]-} ]]; then
-    files+=(config/hypr/hyprlock.conf)
+    files+=(config/hypr/hyprlock.conf config/hypr/hyprlock-backgrounds.conf)
 fi
 if [[ -n ${skipped[mako]-} ]]; then
     sed -i '/^spawn-sh-at-startup.*\/mako\/stack\.py/d' "$niri_config"
