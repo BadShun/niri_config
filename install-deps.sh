@@ -17,7 +17,7 @@ if [[ ${ID:-} != fedora ]] || ! command -v dnf >/dev/null; then
 fi
 
 packages=(
-    niri waybar rofi alacritty mako swaybg swaylock cliphist wl-clipboard ImageMagick wtype
+    niri waybar rofi alacritty mako swaybg cliphist wl-clipboard ImageMagick wtype
     xwayland-satellite xorg-x11-server-Xwayland xdg-desktop-portal-gtk
     fcitx5 fcitx5-rime brise librime-lua fcitx5-gtk3 fcitx5-gtk4 fcitx5-qt5 fcitx5-qt6
     python3-gobject gtk-layer-shell util-linux
@@ -27,8 +27,11 @@ packages=(
     plasma-nm kf6-kcmutils plasma-systemsettings
 )
 
-if (( EUID == 0 )); then
-    dnf install -y "${packages[@]}"
-else
-    sudo dnf install -y "${packages[@]}"
+dnf_cmd=(dnf)
+if (( EUID != 0 )); then
+    dnf_cmd=(sudo dnf)
 fi
+
+"${dnf_cmd[@]}" install -y "${packages[@]}"
+"${dnf_cmd[@]}" copr enable -y sdegler/hyprland
+"${dnf_cmd[@]}" install -y hyprlock

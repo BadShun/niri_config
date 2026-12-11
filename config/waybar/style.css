@@ -288,8 +288,7 @@ window#waybar-slider-popup slider {
     padding: 3px;
 }
 
-#custom-suspend,
-#custom-logout,
+#custom-lock,
 #custom-reboot,
 #custom-shutdown {
     min-width: 14px;
@@ -300,8 +299,7 @@ window#waybar-slider-popup slider {
     font-weight: 900;
 }
 
-#custom-suspend:hover,
-#custom-logout:hover,
+#custom-lock:hover,
 #custom-reboot:hover,
 #custom-shutdown:hover {
     background-color: #34364e;
